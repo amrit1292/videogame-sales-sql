@@ -39,3 +39,4 @@ MySQL (analysis), Excel (charts), PowerPoint (presentation).
 - `sqlprojectvg.sql`: all queries, with comments
 - `vgsales2.csv`: global sales by year (query output)
 - `Video_Game_Analysis.pptx`: presentation of findings
+- [`Video_Game_Sales_Analysis_Report.pdf`](Video_Game_Sales_Analysis_Report.pdf): full project report (8 pages)
